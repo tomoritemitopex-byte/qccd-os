@@ -1,7 +1,0 @@
-Metadata-Version: 2.4
-Name: qccd-os
-Version: 0.1.0
-Summary: A kernel for a 6-ion QCCD trap: syscalls in device terms, billed in physics, honest by default.
-Requires-Python: >=3.10
-License-File: LICENSE
-Dynamic: license-file
