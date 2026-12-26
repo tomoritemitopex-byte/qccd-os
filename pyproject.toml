@@ -10,3 +10,6 @@ requires-python = ">=3.10"
 
 [tool.setuptools.packages.find]
 include = ["qccd_os*"]
+
+[project.optional-dependencies]
+workflow = ["tierkreis>=3.2.0"]
